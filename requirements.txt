@@ -1,0 +1,5 @@
+azure-cosmos>=4.9
+azure-storage-blob>=12.20
+fastapi>=0.110
+python-multipart>=0.0.9
+uvicorn[standard]>=0.27
